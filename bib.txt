@@ -1,0 +1,76 @@
+@article{planck2018,
+    author = {Planck Collaboration},
+    title = {Planck 2018 results. VI. Cosmological parameters},
+    journal = {Astronomy \& Astrophysics},
+    volume = {641},
+    pages = {A6},
+    year = {2020},
+    doi = {10.1051/0004-6361/201833910}
+}
+
+@article{percudani2025uat,
+    author = {Percudani, Miguel Angel},
+    title = {Unified Applicable Time Framework for Modeling Primordial Black Holes},
+    journal = {Preprint},
+    year = {2025},
+    note = {Initial UAT formulation}
+}
+
+@article{percudani2025validation,
+    author = {Percudani, Miguel Angel},
+    title = {Cosmological Validation of the Unified Applicable Time Framework},
+    journal = {This work},
+    year = {2025}
+}
+
+@article{ashtekar2004,
+    author = {Ashtekar, A. and Lewandowski, J.},
+    title = {Background independent quantum gravity: A status report},
+    journal = {Classical and Quantum Gravity},
+    volume = {21},
+    pages = {R53},
+    year = {2004}
+}
+
+@article{rizzo2023hz,
+    author = {Rizzo, L. A. and others},
+    title = {Updated Hubble parameter measurements constraints},
+    journal = {Monthly Notices of the Royal Astronomical Society},
+    volume = {518},
+    pages = {2107},
+    year = {2023}
+}
+
+@article{carr2020pbh,
+    author = {Carr, B. and others},
+    title = {Primordial black holes as dark matter: Recent developments},
+    journal = {Annual Review of Nuclear and Particle Science},
+    volume = {70},
+    pages = {355},
+    year = {2020}
+}
+
+@article{hawking1975,
+    author = {Hawking, S. W.},
+    title = {Particle creation by black holes},
+    journal = {Communications in Mathematical Physics},
+    volume = {43},
+    pages = {199},
+    year = {1975}
+}
+
+@book{weinberg2008,
+    author = {Weinberg, S.},
+    title = {Cosmology},
+    publisher = {Oxford University Press},
+    year = {2008}
+}
+
+@article{sasaki2018,
+    author = {Sasaki, M. and others},
+    title = {Primordial black holes—perspectives in gravitational wave astronomy},
+    journal = {Classical and Quantum Gravity},
+    volume = {35},
+    pages = {063001},
+    year = {2018}
+}
